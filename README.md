@@ -42,5 +42,5 @@ Cada carpeta representa una aplicación Django modular que expone su propia API 
 1. Clona el repositorio:
 
 bash
-git clone https://github.com/tu-usuario/api-tienda-streaming.git
+git clone https://github.com/hernandezlenrique0-netizen/alquiler-video_luis.git
 cd api-tienda-streaming
